@@ -43,6 +43,12 @@ A modern .NET client for the Redmine REST API .
 [![NuGet](https://img.shields.io/nuget/v/redmine-api.svg)](https://www.nuget.org/packages/redmine-api)
 [![Downloads](https://img.shields.io/nuget/dt/redmine-api.svg)](https://www.nuget.org/packages/redmine-api)
 [![Stars](https://img.shields.io/github/stars/zapadi/redmine-net-api.svg?style=social)](https://github.com/zapadi/redmine-api)
+[![NuGet-Signed](https://img.shields.io/nuget/v/redmine-api-signed.svg)](https://www.nuget.org/packages/redmine-api-signed)
+[![Downloads](https://img.shields.io/nuget/dt/redmine-api-signed.svg)](https://www.nuget.org/packages/redmine-api-signed)
+[![NuGet](https://img.shields.io/nuget/v/redmine-api.http.svg)](https://www.nuget.org/packages/redmine-api.http)
+[![Downloads- Redmine.api.http](https://img.shields.io/nuget/dt/redmine-api.http.svg)](https://www.nuget.org/packages/redmine-api.http)
+[![NuGet](https://img.shields.io/nuget/v/redmine-api.http-signed.svg)](https://www.nuget.org/packages/redmine-api.http-signed)
+[![RedmineApi.Http-signed](https://img.shields.io/nuget/dt/redmine-api.http-signed.svg)](https://www.nuget.org/packages/redmine-api.http-signed)
 
 ---
 
