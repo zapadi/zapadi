@@ -36,37 +36,30 @@ Here are some ideas to get you started:
 
 ## 🌟 Featured Projects
 
-### Redmine .NET API
-A modern .NET client for the Redmine REST API .  
+### Redmine .NET API [![Stars](https://img.shields.io/github/stars/zapadi/redmine-net-api.svg?style=social)](https://github.com/zapadi/redmine-api)
+A modern .NET client for the Redmine REST API .
 
-🐙 **`zapadi/redmine-api`** · 📦 **`redmine-api`**   
+· 📦 **`redmine-api`**
 [![NuGet](https://img.shields.io/nuget/v/redmine-api.svg)](https://www.nuget.org/packages/redmine-api)
-[![Downloads](https://img.shields.io/nuget/dt/redmine-api.svg)](https://www.nuget.org/packages/redmine-api)
-[![Stars](https://img.shields.io/github/stars/zapadi/redmine-net-api.svg?style=social)](https://github.com/zapadi/redmine-api)
+[![Downloads](https://img.shields.io/nuget/dt/redmine-api.svg)](https://www.nuget.org/packages/redmine-api)\
+· 📦 **`redmine-api-signed`**
 [![NuGet-Signed](https://img.shields.io/nuget/v/redmine-api-signed.svg)](https://www.nuget.org/packages/redmine-api-signed)
-[![Downloads](https://img.shields.io/nuget/dt/redmine-api-signed.svg)](https://www.nuget.org/packages/redmine-api-signed)
+[![Downloads](https://img.shields.io/nuget/dt/redmine-api-signed.svg)](https://www.nuget.org/packages/redmine-api-signed)\
+· 📦 **`redmine-api.http`**
 [![NuGet](https://img.shields.io/nuget/v/redmine-api.http.svg)](https://www.nuget.org/packages/redmine-api.http)
-[![Downloads- Redmine.api.http](https://img.shields.io/nuget/dt/redmine-api.http.svg)](https://www.nuget.org/packages/redmine-api.http)
+[![Downloads- Redmine.api.http](https://img.shields.io/nuget/dt/redmine-api.http.svg)](https://www.nuget.org/packages/redmine-api.http)\
+· 📦 **`redmine-api.http-signed`**
 [![NuGet](https://img.shields.io/nuget/v/redmine-api.http-signed.svg)](https://www.nuget.org/packages/redmine-api.http-signed)
 [![RedmineApi.Http-signed](https://img.shields.io/nuget/dt/redmine-api.http-signed.svg)](https://www.nuget.org/packages/redmine-api.http-signed)
 
 ---
 
-### VIES .NET API
+### VIES .NET API [![Stars](https://img.shields.io/github/stars/zapadi/vies-dotnet.svg?style=social)](https://github.com/zapadi/vies-dotnet)
 EU VAT validation for .NET API.
 
-🐙 **`zapadi/vies-dotnet`** · 📦 **`vies-dotnet-api`**   
+· 📦 **`vies-dotnet-api`**
 [![NuGet](https://img.shields.io/nuget/v/vies-dotnet-api.svg)](https://www.nuget.org/packages/vies-dotnet-api)
 [![Downloads](https://img.shields.io/nuget/dt/vies-dotnet-api.svg)](https://www.nuget.org/packages/vies-dotnet-api)
-[![Stars](https://img.shields.io/github/stars/zapadi/vies-dotnet.svg?style=social)](https://github.com/zapadi/vies-dotnet)
-
----
-
-## 📦 NuGet Packages
-| Package | What it does | Install |
-|---|---|---|
-| **Redmine.Net.Api** | Redmine REST client (issues, projects, users, etc.) | `dotnet add package redmine-api` |
-| **vies-dotnet-api** | Validate EU VAT IDs (VIES) | `dotnet add package vies-dotnet-api` |
 
 ---
 
